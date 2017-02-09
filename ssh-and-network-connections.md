@@ -1,16 +1,13 @@
 # Introduction
 **SSH** (Secure Shell) is a useful tool to remotely connect to another machine (e.g. your computer to the odroid on the barc). Once the connection is established you will have access to the filesystem and all command line tools on the odroid, including the launch of ROS nodes. There’s also a method to run a distributed ROS-system (more info below) where one roscore runs on one specified machine,  while the nodes are running on different machines, while still communicating via topics and messages as if they were on the same machine.
 
-# Useful networking commands
-```
-$ ssh <username>@<remote-address>          # ssh connect to remote server
-$ pinky                                    # lists current user
-$ who                                      # lists current user information
-$ ifconfig -a                              # show ip configuration
-$ hostname                                 # show your hostname
-```
+### Terminology
+* *username* - name of user. One machine many have many users. You can check it with the command `$ whoami`
+* *hostname* - name of system DNS (Domain name system). This information is important when a machine is connected to a _network_ of other machines. You can check it with the command `$ hostname`
 
-# Steps for remotion connection to odroid via ssh
+Typically, at the terminal command prompt, you'll see `<username>@<hostname>`. 
+
+# Steps for remotion connection to odroid via ssh 
 1. First, connect to odroid's network. If the odroid has a Xilinx router connected to it, the network name and password are written on the router itself. If you’re using a wireless AP utility (instead of the router), the network credentials are in the file `/etc/init/accesspoint.conf`
 
 2. Open a terminal and enter `$ ssh odroid@192.168.100.100` and enter the password when prompted (default pwd: odroid)
@@ -30,6 +27,16 @@ Follow the steps in [this tutorial](https://linuxconfig.org/passwordless-ssh). N
 
 Useful extra information
 SSH uses port number 22
+
+# Useful networking commands
+```
+$ ssh <username>@<remote-address>          # ssh connect to remote server
+$ pinky                                    # lists current user
+$ who                                      # lists current user information
+$ whoami                                   # print current user ID (i.e. username)
+$ ifconfig -a                              # show ip configuration
+$ hostname                                 # print hostname
+```
 
 # ROS on multiple machines
 the command `roscore` runs on one machine, but many ros nodes can run across several machines in a network. The basic steps are outlined below.
