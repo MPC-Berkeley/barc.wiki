@@ -1,6 +1,65 @@
 Below is a list of common git commands organized by function. For a good tutorial, check our [this resources](https://www.atlassian.com/git/tutorials/what-is-version-control) by AtLassian.
 
-### Editing files and workspaces
+## How to clone a repository
+Clone either ssh method or https protocol. SSH is probably more convenient overall because you do not need to log your credentials if you are a contributor to the repository, but you neet to set up ssh-keys, which requires following a [few steps](https://help.github.com/articles/connecting-to-github-with-ssh/) initially. HTTPS is easier initially because you do not need any user credentials, but to commit to the main repo, you'll need to log on
+```
+git clone git@github.com:MPC-Berkeley/barc.git 
+git clone https://github.com/MPC-Berkeley/barc.git
+```
+
+## How to commit a file:
+```
+git add . (this adds all the file)
+git commit -m "Commit message"
+git fetch (Attach all the on-line branches, now you can checkout)
+git push origin BRANCH-NAME (It is always better to push a single branch)
+git reset *.mp4 (This removes from the staging are all the file *.mp4 so that they do not get pushed to GitHub)
+```
+
+## How to create a branch
+```
+git branch NewBranch
+git branch -a (Shows the branches online, very useful)
+git checkout NewBranch
+git push --set-upstram origin NewBranch
+```
+
+## How to merge a branch
+```
+git checkout master
+git pull
+git merge NewBranch
+```
+
+## How to delete a branch
+```
+git branch -d NewBranch
+git push origin --delete NewBranch
+```
+
+## How to see and analyses your last commits:
+```
+git log --oneline (This shows the commit_ID)
+git diff
+git checkout commit_ID (This brings you back to that particular commit)
+```
+
+## How to revert to an old version:
+Need to get ID of desired ommit
+```
+git reset --hard commit_ID
+```
+
+## How to fork:
+Go on the BARC github page and fork to your repository
+```
+git clone "the forked url in your repo"
+git add upstream "originl url"
+git push (Need to push to your repository what you just pulled from the repository you forked)
+git fetch origin "BRANCH-NAME"
+```
+
+## Editing files and workspaces
 ```
 git add <file>              # adds file to the staging area
 git add *                   # add all files starting from this directory
@@ -20,7 +79,7 @@ git remote add <branch>               # adds a branch to remote
 git push -u <branch>                    # push upstream, add upstream tracking reference
 ```
 
-### Working with branches and commits
+## Working with branches and commits
 ```
 git checkout <commit>                             # view branch -> make working directory match the commit
 git checkout master                               # return to master branch
@@ -30,7 +89,7 @@ git branch -r                                   # view remote branches
 git branch <branch>                             # creates a new branch named <branch>
 ```
 
-### Working with remote repos (=online server)
+## Working with remote repos (=online server)
 ```
 git fetch <remote> <branch>      # imports commits from remote repository into local repo, stored as remote branches
 git fetch origin                 # download all remote branches from the main repo
@@ -41,7 +100,7 @@ git pull --rebase
 git push <remote> <branch>
 ```
 
-### Merging changes
+## Merging changes
 ```
 git diff                        # view differences between commits. can also use difftool more more advanced stuff
 git merge <branch>              # merges branch <branch> to current branch
@@ -58,7 +117,7 @@ git log
 gitk
 ```
 
-### Explanations of a few terms
+## Explanations of a few terms
 * Remote = remote connection to server (remote repository)
 * Origin remote: remote connection to cloned repository
 * SCM = Source Control Management
