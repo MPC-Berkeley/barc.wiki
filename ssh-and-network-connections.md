@@ -13,7 +13,7 @@ $ hostname                                 # show your hostname
 # Steps for remotion connection to odroid via ssh
 1. First, connect to odroid's network. If the odroid has a Xilinx router connected to it, the network name and password are written on the router itself. If you’re using a wireless AP utility (instead of the router), the network credentials are in the file `/etc/init/accesspoint.conf`
 
-2. Open a terminal and enter $ssh odroid@192.168.100.100, enter the password when prompted (default pwd: odroid)
+2. Open a terminal and enter `$ ssh odroid@192.168.100.100` and enter the password when prompted (default pwd: odroid)
 Note that the IP address of the odroid might change, can check by running the command  `ifconfig -a` on the odroid
 
 # Set up automatic ssh
