@@ -1,0 +1,46 @@
+# Introduction
+**SSH** (Secure Shell) is a useful tool to remotely connect to another machine (e.g. your computer to the odroid on the barc). Once the connection is established you will have access to the filesystem and all command line tools on the odroid, including the launch of ROS nodes. There’s also a method to run a distributed ROS-system (more info below) where one roscore runs on one specified machine,  while the nodes are running on different machines, while still communicating via topics and messages as if they were on the same machine.
+
+# Useful networking commands
+```
+$ ssh <username>@<remote-address>          # ssh connect to remote server
+$ pinky                                    # lists current user
+$ who                                      # lists current user information
+$ ifconfig -a                              # show ip configuration
+$ hostname                                 # show your hostname
+```
+
+# Steps for remotion connection to odroid via ssh
+1. First, connect to odroid's network. If the odroid has a Xilinx router connected to it, the network name and password are written on the router itself. If you’re using a wireless AP utility (instead of the router), the network credentials are in the file `/etc/init/accesspoint.conf`
+
+2. Open a terminal and enter $ssh odroid@192.168.100.100, enter the password when prompted (default pwd: odroid)
+Note that the IP address of the odroid might change, can check by running the command  `ifconfig -a` on the odroid
+
+# Set up automatic ssh
+Authentication of your computer with the odroid (really useful)
+Running the following commands on your machine
+```
+$ ssh-keygen                                                         # create key on your computer
+$ ssh-copy-id odroid@192.168.100.100                                 # copy it to the odroid
+$ ssh-keyscan -H odroid, 192.168.100.100 >> ~/.ssh/known_hosts       # add the odroid to your known_hosts file
+```
+
+More info:
+Follow the steps in [this tutorial](https://linuxconfig.org/passwordless-ssh). Note, after following those steps, you'll need to also run `ssh-add`  and `ssh-keyscan -H odroid,192.168.100.100 >> ~/.ssh/known_hosts` 
+
+Useful extra information
+SSH uses port number 22
+
+# ROS on multiple machines
+the command `roscore` runs on one machine, but many ros nodes can run across several machines in a network. The basic steps are outlined below.
+1. Select master computer to run `roscore`
+2. Get hostname of master computer using `hostname`
+3. Add the environment variable ROS_MASTER_URI with the command `$ export ROS_MASTER_URI=http://<hostname>:11311 ` on all machines. Note, if <hostname> does not work, use the respective IP-address instead
+4. In your launch file, define "machine" and address tags and pass them to every node that is started. For more information, read [here](http://wiki.ros.org/roslaunch/XML/machine). A simple launch script would be 
+```
+<launch>
+  <machine name="foo" address="foo-address" env-loader="/opt/ros/fuerte/env.sh" user="someone"/>
+  <node machine="foo" name="footalker" pkg="test_ros" type="talker.py" />
+</launch>
+```
+For an example, refer to [this example](https://github.com/MPC-Berkeley/barc/blob/LMPC/workspace/src/barc/launch/run_lmpc_remote.launch) launch file
