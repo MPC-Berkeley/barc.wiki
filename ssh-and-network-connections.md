@@ -39,9 +39,10 @@ $ hostname                                 # print hostname
 ```
 
 # ROS on multiple machines
-the command `roscore` runs on one machine, but many ros nodes can run across several machines in a network. The basic steps are outlined below.
-1. Select master computer to run `roscore`
-2. Get hostname of master computer using `hostname`
+The command `roscore` runs on one machine, but many ROS nodes can run across several machines in a network. To following steps cover the process
+
+1. Select a master computer to run `roscore`
+2. Get the hostname of master computer using `$ hostname`
 3. Add the environment variable ROS_MASTER_URI with the command `$ export ROS_MASTER_URI=http://<hostname>:11311 ` on all machines. Note, if <hostname> does not work, use the respective IP-address instead
 4. In your launch file, define "machine" and address tags and pass them to every node that is started. For more information, read [here](http://wiki.ros.org/roslaunch/XML/machine). A simple launch script would be 
 ```
