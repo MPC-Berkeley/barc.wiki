@@ -14,8 +14,7 @@ Typically, at the terminal command prompt, you'll see `<username>@<hostname>`.
 Note that the IP address of the odroid might change, can check by running the command  `ifconfig -a` on the odroid
 
 # Set up automatic ssh
-Authentication of your computer with the odroid (really useful)
-Running the following commands on your machine
+You can automatically connect to the odroid using ssh-keys (as opposed to supply credentials every time you log in). Run the following commands on your machine
 ```
 $ ssh-keygen                                                         # create key on your computer
 $ ssh-copy-id odroid@192.168.100.100                                 # copy it to the odroid
