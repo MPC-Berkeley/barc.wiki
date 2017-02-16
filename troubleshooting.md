@@ -1,5 +1,5 @@
 ## Corrupted file system
-@author: Kegan Kawamura (kgnkwmr@berkeley.edu) for the documentation
+@author: Kegan Kawamura (kgnkwmr@berkeley.edu)
 
 If for some reason the Odroid's file system becomes corrupt, the Odroid may not be able to boot properly. To fix this, it is necessary to repair the eMMC. Since the Odroid cannot boot, it is necessary to repair the chip externally.
 
