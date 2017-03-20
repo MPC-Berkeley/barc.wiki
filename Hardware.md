@@ -2,6 +2,12 @@
 
 ODROIDs are single-board computers that can run Android and Linux distributions. For the BARC project, the ODROID is used as the central computer for each BARC car, and runs a Linux-based OS through the eMMC (see next section). In other words, to control the car, you will need to communicate and modify the ODROID on each car.
 
+### Odroid Diagram (top)
+![alt tag](https://www.crazypi.com/image/cache/data/Odroid/XU4/xu4_3-autoxauto.jpg)
+
+### Odroid Diagram (bottom)
+<img src="http://dn.odroid.com/homebackup/201412042047141455.jpg"/>
+
 ## Connecting to the odroid
 
 You can connect to the odroid one of two ways.
@@ -56,17 +62,11 @@ Before flashing the eMMC, you will need to a labtop, a microSD-to-eMMC adaptor a
     * dd command (Mac/Linux, instructions [here](https://help.ubuntu.com/community/DriveImaging) )
 5. Re-attached eMMC the odroid
 
-Before turning on the odroid, attach real-time clock battery to the corresponding port on the odroid (at mid-top edge, see image below). 
+Before turning on the odroid, attach real-time clock battery to the corresponding port on the odroid (at mid-top edge, see odroid diagram in above section). 
 Next, use a HDMI-to-DVI cable to connect your odroid to a monitor. 
 Use the outlet adapter to power the odroid via the 5V4A DC Input port (mid-left). 
 If everything goes smoothly, you should a desktop background similar to the one below.
 
-
-### Odroid Diagram (top)
-![alt tag](https://www.crazypi.com/image/cache/data/Odroid/XU4/xu4_3-autoxauto.jpg)
-
-### Odroid Diagram (bottom)
-<img src="http://dn.odroid.com/homebackup/201412042047141455.jpg"/>
 
 ### Connecting eMMC (red) to eMMC-to-microSD adapter (blue), with microSD-to-USB adapter (black)
 <img src="http://static.generation-robots.com/5914-thickbox_default/8-gb-odroid-xu3xu4-emmc-module.jpg" width="200" height="200" />
