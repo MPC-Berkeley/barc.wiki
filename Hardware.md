@@ -67,6 +67,7 @@ and
     <td>D17 = A3</td> 
   </tr>
 </table>
+
 ___
 ## ROS communication test
 To ensure that ROS master can communicate with the arduino node, run the following commands in separate terminal windows
