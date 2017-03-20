@@ -1,5 +1,5 @@
 
-#Arduino
+# Arduino
 
 Arduino connections
 
@@ -102,7 +102,7 @@ ___
 + Encoders now use software interrupts (formerly hardware interrupts. Install the necessary library by running `source ~/barc/scripts/install_enable_interrupt.sh`
 + The arduino sends commands to the servo and motor using pulse width modulation. These commands are sent using the `write(pwm_angle)` and `writemicroSeconds(us)` member functions of a `Servo` object. Refer to [this article](http://makezine.com/2014/04/23/arduinos-servo-library-angles-microseconds-and-optional-command-parameters/) for more clarification on these functions 
 
-#Battery
+# Battery
 
 #### Charging the battery
 We use a 2 Cell 7.4 V Turnigy LiPo Battery to power the RC car.
