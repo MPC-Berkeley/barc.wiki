@@ -36,14 +36,14 @@ A quick summary of the folders or 'spaces' taken from [ROS wiki](http://wiki.ros
 In general, users work only within the `src` folder.
 
 ## Packages
-Software in ROS is organized in packages. A few of the packages included in /barc/workspace
-*   barc
+Software in ROS is organized in packages. A few of the packages included in `~/barc/workspace`
+*   **barc**
     * barc is the main package for autonomous driving with the RC vehicle. This packages includes example controllers, model-based observers, and other utility modules (e.g. filtering, imu driver, etc.) to control the vehicle. 
-*   barc_gui
+*   **barc_gui**
     * barc_gui is a package for a cloud service pluggin using the ROS rqt gui. During experiments, the user can select which actuator/sensor messages (i.e. motor, encoder, imu, ultrasound, etc.) to record to bagfiles. After the experiment finishes, the data inside the bagfile is parsed, formatted, and pushed to the cloud. To view the data, go to [this site](http://dator.forge9.com/) 
-*   data_service
+*   **data_service**
     * data_service is a package for the cloud service functionality. It handles the communication details (authentication, POST/GET requests, etc.) between the client (odroid) and the server.
-*   rqt_common_plugins
+*   **rqt_common_plugins**
     *  rqt_common_plugins is a sub-package for the ROS rqt package, which allows users to drag and drop userful pluggins into a QT-based graphical user interface. This package is forked from the main rqt_common_plugins package, ROS package wiki [here](http://wiki.ros.org/rqt_common_plugins). This forked version fixes some bugs with the main package 
 
 #### View installed packages
