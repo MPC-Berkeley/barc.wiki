@@ -188,25 +188,25 @@ roscore
 rosrun rosserial_python serial_node.py
 ```
 Your terminal should output connection information similar to the following. If you see any error messages, then something is wrong with the connection, try reflashing the arduino
+```
+ (barc)odroid@odroid:~$ rosrun rosserial_python serial_node.py
 
-(barc)odroid@odroid:~$ rosrun rosserial_python serial_node.py
+ [INFO]  [WallTime: 1469676336.827668] ROS Serial Python Node
 
-[INFO]  [WallTime: 1469676336.827668] ROS Serial Python Node
+ [INFO]  [WallTime: 1469676336.843514] Connecting to /dev/ttyUSB0 at 57600 baud
 
-[INFO]  [WallTime: 1469676336.843514] Connecting to /dev/ttyUSB0 at 57600 baud
+ [INFO]  [WallTime: 1469676339.335939] Note: publish buffer size is 280 bytes
 
-[INFO]  [WallTime: 1469676339.335939] Note: publish buffer size is 280 bytes
+ [INFO]  [WallTime: 1469676339.338132] Setup publisher on encoder [barc/Encoder]
 
-[INFO]  [WallTime: 1469676339.338132] Setup publisher on encoder [barc/Encoder]
+ [INFO]  [WallTime: 1469676339.346496] Setup publisher on rc_inputs [barc/ECU]
 
-[INFO]  [WallTime: 1469676339.346496] Setup publisher on rc_inputs [barc/ECU]
+ [INFO]  [WallTime: 1469676339.358420] Setup publisher on ultrasound [barc/Ultrasound]
 
-[INFO]  [WallTime: 1469676339.358420] Setup publisher on ultrasound [barc/Ultrasound]
+ [INFO]  [WallTime: 1469676339.374436] Note: subscribe buffer size is 280 bytes
 
-[INFO]  [WallTime: 1469676339.374436] Note: subscribe buffer size is 280 bytes
-
-[INFO]  [WallTime: 1469676339.376341] Setup subscriber on ecu_pwm [barc/ECU]
-
+ [INFO]  [WallTime: 1469676339.376341] Setup subscriber on ecu_pwm [barc/ECU]
+```
 
 
 ___
