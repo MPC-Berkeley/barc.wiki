@@ -9,14 +9,14 @@ For all vehicle models, we set a body frame coordinate system in which the posit
 ********************
 ## Nomenclature
 
-![image](https://github.com/BARCproject/barc/raw/master/docs/imgs/nomenclature.PNG)
+<img src="https://github.com/BARCproject/barc/raw/master/docs/imgs/nomenclature.PNG" width="600" height="400">
 
 ********************
 ## Kinematic model
 
 Kinematic models succinctly capture the motion of the vehicle from the velocity and steering angle using geometry.
 
-![image](https://github.com/BARCproject/barc/raw/master/docs/imgs/kinBkMdl_eqns.PNG)
+<img src="https://github.com/BARCproject/barc/raw/master/docs/imgs/kinBkMdl_eqns.PNG" width="400" height="250">
 
 The descriptor kinematic implies that this model does not consider the mass of the vehicle.
 This model captures the trajectory of the vehicle well at low speeds, for which the slip angle is small (i.e. only a few degrees)
@@ -64,4 +64,4 @@ The dynamics are obtained from Newtonian mechanics, using principles from the ba
 of linear and angular momentum. For a vehicle with rear wheel drive, the equations of motion
 are as shown below.
 
-![image](https://github.com/BARCproject/barc/raw/master/docs/imgs/dynBkMdl_eqns.PNG)
+<img src="https://github.com/BARCproject/barc/raw/master/docs/imgs/dynBkMdl_eqns.PNG" width="400" height="300">
