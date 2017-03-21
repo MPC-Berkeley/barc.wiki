@@ -47,11 +47,11 @@ For the OS to run on the ODROID, a memory disk must be flashed with the OS, and 
 
 ### Flashing the ODROID via eMMC
 
-We provide an image file of the odroid which you can flash onto your odroid using the steps described below. By downloading and flashing this image file onto the odroid's eMMC chip, you will have an exact copy of the entire operating system, including installed software, packages, and tools (e.g. ROS, openCV, Julia, etc)  necessary to run experiments. The image file is available [here](http://dator.forge9.com/static/odroid_3_18.img). The image file is large (~14GB), so it is recommended to download it overnight with a stable connection. To verify a successful download, check the MD5 hash value (for Windows refer to [here](https://support.microsoft.com/en-us/kb/889768), for Mac/Linux use the md5 / md5sum command). You should the exact MD5 value below; if not, something probably got corrupted during the download, try re-downloading
+We provide an image file of the odroid which you can flash onto your odroid using the steps described below. By downloading and flashing this image file onto the odroid's eMMC chip, you will have an exact copy of the entire operating system, including installed software, packages, and tools (e.g. ROS, openCV, Julia, etc)  necessary to run experiments. The image file is available [here](http://dator.forge9.com/static/odroid_3_18.img). The image file is large (~14GB), so it is recommended to download it overnight with a stable connection. To verify a successful download, check the MD5 hash value (for Windows refer to [here](https://support.microsoft.com/en-us/kb/889768), for Mac/Linux use the md5 / md5sum command). You should see the exact MD5 value below; if not, something probably got corrupted during the download, try re-downloading
 
  014a8d3030e348660493b17575b43759
 
-Before flashing the eMMC, you will need to a labtop, a microSD-to-eMMC adaptor and a microSD card reader (if your laptop doesn't have an SD port). The main steps for flashing are as follows 
+Before flashing the eMMC, you will need to use a laptop, a microSD-to-eMMC adaptor, and a microSD card reader (if your laptop doesn't have an SD port). The main steps for flashing are as follows 
 
 1. Remove eMMC from odroid (refer to odroid diagram bottom view, below)
 2. Connect eMMC to microSD-to-eMMC adapter (refer to adapter diagram below)
@@ -65,7 +65,7 @@ Before flashing the eMMC, you will need to a labtop, a microSD-to-eMMC adaptor a
 Before turning on the odroid, attach real-time clock battery to the corresponding port on the odroid (at mid-top edge, see odroid diagram in above section). 
 Next, use a HDMI-to-DVI cable to connect your odroid to a monitor. 
 Use the outlet adapter to power the odroid via the 5V4A DC Input port (mid-left). 
-If everything goes smoothly, you should a desktop background similar to the one below.
+If everything goes smoothly, you should see a desktop background similar to the one below.
 
 
 ### Connecting eMMC (red) to eMMC-to-microSD adapter (blue), with microSD-to-USB adapter (black)
@@ -79,13 +79,13 @@ If everything goes smoothly, you should a desktop background similar to the one 
 
 After the image is flashed, the usable space of the eMMC will be about the size of the image file (~14GB), so we want to expand the size of the eMMC to its full capacity (~58GB).
  
-you will need to a labtop with Linux or Unbuntu, Gparted (Linux partition manager), a microSD-to-eMMC adaptor, and a microSD card reader (if your laptop doesn't have an SD port). The main steps are as follows:
+you will need to use a laptop with Linux or Ubuntu, Gparted (Linux partition manager), a microSD-to-eMMC adaptor, and a microSD card reader (if your laptop doesn't have an SD port). The main steps are as follows:
 
 1. Install Gparted by typing the command below in terminal if it has not been installed. Gparted is not installed by default.
 
    $ sudo apt-get install gparted 
 
-2. Remove eMMC from ordroid, connect eMMC to microSD-to-eMMC adapter, and attach eMMC adapter (with eMMC) to laptop. (See first three steps in the previous section of "Flasing the odroid").
+2. Remove eMMC from odroid, connect eMMC to microSD-to-eMMC adapter, and attach eMMC adapter (with eMMC) to laptop. (See first three steps in the previous section of "Flasing the odroid").
 3. Select a USB drive to read by going to Devices(top left taps)> USB> "your USB name". (See the image of selecting USB below). 
 4. Open Gparted and be sure to select the correct drive to resize at the top right corner (the one with 58GB). (See image of selecting a drive in Gparted below).
 5. Select the correct partition with a file system of "ext4" and a size of about 14.55GB and click the orange arrow to resize. (See image below).
