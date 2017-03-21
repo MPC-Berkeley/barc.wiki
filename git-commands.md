@@ -1,4 +1,4 @@
-Below is a list of common git commands organized by function. For a good tutorial, check our [this resources](https://www.atlassian.com/git/tutorials/what-is-version-control) by AtLassian.
+Below is a list of common git commands organized by function. For a good tutorial, check out [this resource](https://www.atlassian.com/git/tutorials/what-is-version-control) by AtLassian.
 
 ## How to clone a repository
 You can clone either using an ssh or https protocol. SSH is probably more convenient overall because you do not need to log your credentials if you are a contributor to the repository, but you neet to set up ssh-keys, which requires following a [few steps](https://help.github.com/articles/connecting-to-github-with-ssh/) initially. HTTPS is easier initially because you do not need any user credentials, but to commit to the main repo, you'll need to log on.
