@@ -7,7 +7,7 @@
 
 Typically, at the terminal command prompt, you'll see `<username>@<hostname>`. 
 
-# Steps for remotion connection to odroid via ssh 
+# Steps for remote connection to odroid via ssh 
 1. First, connect to odroid's network. If the odroid has a Xilinx router connected to it, the network name and password are written on the router itself. If you’re using a wireless AP utility (instead of the router), the network credentials are in the file `/etc/init/accesspoint.conf`
 
 2. Open a terminal and enter `$ ssh odroid@192.168.100.100` and enter the password when prompted (default pwd: odroid)
@@ -41,11 +41,11 @@ $ hostname                                 # print hostname
 ```
 
 # ROS on multiple machines
-The command `roscore` runs on one machine, but many ROS nodes can run across several machines in a network. To following steps cover the process
+The command `roscore` runs on one machine, but many ROS nodes can run across several machines in a network. The following steps cover the process
 
 1. Select a master computer to run `roscore`
 2. Get the hostname of master computer using `$ hostname`
-3. Add the environment variable ROS_MASTER_URI with the command `$ export ROS_MASTER_URI=http://<hostname>:11311 ` on all machines. Note, if <hostname> does not work, use the respective IP-address instead
+3. Add the environment variable ROS_MASTER_URI with the command `$ export ROS_MASTER_URI=http://<hostname>:11311 ` on all machines. Note, if <hostname> does not work, use the respective IP-address instead.
 4. In your launch file, define "machine" and address tags and pass them to every node that is started. For more information, read [here](http://wiki.ros.org/roslaunch/XML/machine). A simple launch script would be 
 ```
 <launch>
