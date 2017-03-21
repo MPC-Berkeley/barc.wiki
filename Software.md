@@ -2,6 +2,7 @@
 
 As explained in [Home](https://github.com/MPC-Berkeley/barc/wiki), an open-source library and set of tools for programming robots. The advantage of ROS is its use of nodes and topics, which allows programs as separate modules, allowing ease for running programs in parallel. This wiki will not include a tutorial on ROS, but there are many useful resources available.
 
+* [Documentation](http://wiki.ros.org/) of ROS.
 * [Tutorials](http://wiki.ros.org/ROS/Tutorials) provided by the official ROS website.
 
 Instead, this wiki will focus on ROS commands/tools that are useful or relevant to BARC, and how to use them with the system.
