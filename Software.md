@@ -23,6 +23,18 @@ Below is a list of some commonly used commands. Check [this link](http://wiki.ro
 * Print the publishing rate of a topic
   * `rostopic hz <topic>`
 
+## ROS Workspace
+
+A quick summary of the folders or 'spaces' taken from [ROS wiki](http://wiki.ros.org/catkin/workspaces#Build_Space)
+
+> The **source** (src) space contains the source code of ROS packages.
+
+> The **build** space is where CMake is invoked to build the packages in the source space
+
+> The **development** (devel) space is where built targets are placed prior to being installed.
+
+In general, users work only within the `src` folder
+
 # Register with the cloud
 In your home directory, edit a file named `team_name.sh` to define a user name, then in four separate terminals, execute the following
 ```
