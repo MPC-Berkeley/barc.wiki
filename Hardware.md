@@ -12,7 +12,7 @@ ODROIDs are single-board computers that can run Android and Linux distributions.
 
 You can connect to the odroid one of two ways.
 
-### Direction connection
+### Direct connection
 
 As you did in the section on flashing, you can directly connect the odroid to a monitor using an HDMI cable. 
 Plug in additional peripherals, such as a keyboard and mouse, to program the odroid. 
