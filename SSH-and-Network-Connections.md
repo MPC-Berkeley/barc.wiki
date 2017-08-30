@@ -25,7 +25,7 @@ More info:
 Follow the steps in [this tutorial](https://linuxconfig.org/passwordless-ssh). Note, after following those steps, you'll need to also run `ssh-add`  and `ssh-keyscan -H odroid,192.168.100.100 >> ~/.ssh/known_hosts` 
 
 IMPORTANT: For ROS communication across multiple machine, the ssh connection needs to use an RSA protocol for authentication. To ensure your using this authentication method, use the command
-`ssh -o HostKeyAlgorithm=ssh-rsa odroid@192.168.100.100 `
+`ssh -o HostKeyAlgorithms=ssh-rsa odroid@192.168.100.100 `
 
 Useful extra information
 SSH uses port number 22
