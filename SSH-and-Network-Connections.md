@@ -56,3 +56,4 @@ The command `roscore` runs on one machine, but many ROS nodes can run across sev
 For an example, refer to [this example](https://github.com/MPC-Berkeley/barc/blob/LMPC/workspace/src/barc/launch/run_lmpc_remote.launch) launch file
 
 # Remote Desktop
+When you use SSH to connect to the odroid, you can only run commands through the terminal and need to re-enter the SSH commands each time you open a new tab. Fortunately, you can use a remote desktop software such as [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to view the odroid's desktop directly from your computer.
