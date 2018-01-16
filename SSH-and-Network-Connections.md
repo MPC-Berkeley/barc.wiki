@@ -54,3 +54,5 @@ The command `roscore` runs on one machine, but many ROS nodes can run across sev
 </launch>
 ```
 For an example, refer to [this example](https://github.com/MPC-Berkeley/barc/blob/LMPC/workspace/src/barc/launch/run_lmpc_remote.launch) launch file
+
+# Remote Desktop
