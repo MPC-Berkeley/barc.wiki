@@ -70,4 +70,4 @@ When you use SSH to connect to the odroid terminal, it may feel difficult to edi
 4. Enter a Name for this connection and click Ok.
 5. Connect to the odroid. 
 
-If an error occurs such as encryption or rgb pixel format, run the `fix_vino.sh` script on the odroid again. This should solve the issue.
+If an error occurs such as encryption or rgb pixel format, run the `fix_vino.sh` script on the odroid again.
