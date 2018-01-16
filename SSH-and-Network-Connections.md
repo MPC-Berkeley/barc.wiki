@@ -60,7 +60,8 @@ When you use SSH to connect to the odroid terminal, it may feel difficult to edi
 
 ### On odroid:
 1. Open a terminal and enter `sudo bash ~/barc/scripts/fix_vino.sh`. When prompted for the password, type `odroid`.
-2. Wait for the script to run and odroid to reboot.
+2. Enter `Y` when asked to re-install `vino`. 
+3. Wait for odroid to reboot.
 
 ### On computer:
 1. Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) on your computer.
