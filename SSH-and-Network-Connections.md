@@ -56,7 +56,17 @@ The command `roscore` runs on one machine, but many ROS nodes can run across sev
 For an example, refer to [this example](https://github.com/MPC-Berkeley/barc/blob/LMPC/workspace/src/barc/launch/run_lmpc_remote.launch) launch file
 
 # Remote Desktop
-When you use SSH to connect to the odroid terminal, it may feel difficult to edit files and you also need to re-enter the SSH commands each time you open a new tab. Fortunately, you can use a remote desktop software such as [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to interact with the odroid's desktop directly from your computer. Complete the following steps to use a virtual desktop software:
+When you use SSH to connect to the odroid terminal, it may feel difficult to edit files and you also need to re-enter the SSH commands each time you open a new tab. Fortunately, you can use a remote desktop software such as VNC Viewer to interact with the odroid's desktop directly from your computer. Complete the following steps to use a virtual desktop software:
 
 ### On odroid:
-1. Open a terminal and enter `sudo bash ~/barc/scripts/fix_vino.sh'. When prompted for the password, type `odroid`.
+1. Open a terminal and enter `sudo bash ~/barc/scripts/fix_vino.sh`. When prompted for the password, type `odroid`.
+2. Wait for the script to run and odroid to reboot.
+
+### On computer:
+1. Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) on your computer.
+2. Run VNC Viewer and click File>New Connection.
+3. In the VNC Server prompt, type your default odroid IP address e.g. `10.0.0.1`.
+4. Enter a Name for this connection and click Ok.
+5. Connect to the odroid. 
+
+If an error occurs such as encryption or rgb pixel format, run the `fix_vino.sh` script on the odroid again. This should solve the issue.
